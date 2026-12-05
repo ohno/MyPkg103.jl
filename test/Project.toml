@@ -1,0 +1,6 @@
+[deps]
+MyPkg103 = "f0b151fc-d999-45c6-9da0-b821fe7d5dd2"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Test = "1"
